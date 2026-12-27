@@ -15,7 +15,7 @@ Software engineer focused on security, architecture and AI.
 
 I like modernizing and migrating legacy code, designing systems that don't give up on load :), and building security in from the start.
 
-I've published a [paper in IEEE Xplore](https://ieeexplore.ieee.org/document/10581124) on how Cyber-Attack Defense System can be Enhanced by Artificial Intelligence.
+
 
 ## Currently learning
 
